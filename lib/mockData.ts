@@ -119,6 +119,16 @@ const initialUsers: User[] = [
     createdAt: '2024-01-01T00:00:00.000Z',
     updatedAt: '2024-01-01T00:00:00.000Z',
   },
+  {
+    id: '11',
+    username: 'mengmeng666',
+    password: 'mengmeng1314520',
+    birthday: '2009-03-08',
+    name: '紫萌宝宝',
+    avatar: '🌹',
+    createdAt: '2024-01-01T00:00:00.000Z',
+    updatedAt: '2024-01-01T00:00:00.000Z',
+  },
 ];
 
 // 计算initialUsers的指纹（用于检测代码修改）
